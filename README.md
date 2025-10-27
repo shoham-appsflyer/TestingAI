@@ -26,9 +26,15 @@ pip install -r requirements.txt
 
 ## Usage
 
-Run the application:
+Run the application (always use venv):
 ```bash
+source venv/bin/activate
 python main.py
+```
+
+Or in one line:
+```bash
+source venv/bin/activate && python main.py
 ```
 
 ## Project Structure

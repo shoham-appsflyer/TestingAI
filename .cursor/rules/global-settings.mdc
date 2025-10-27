@@ -27,7 +27,7 @@ Do not affirm my statements or assume my conclusions are correct. Question assum
 - Keep code SOLID and simple - separation of concerns without over-engineering  
 - Aim to keep files under 300 lines - split if it improves clarity
 - Write tests for critical paths only.
-- **ALWAYS use Python's `logging` module** Refer to @python-loggin.mdc. NO REGULAR PRINT COMMANDS
+- ALWAYS use Python's `logging` module** Refer to {@python-loggin.mdc}. NO REGULAR PRINT COMMANDS
 
  
 ## PROHIBITED ACTIONS
