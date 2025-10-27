@@ -1,12 +1,11 @@
-import io
 import logging
 import random
 import tkinter as tk
-from tkinter import scrolledtext, ttk
-from urllib.request import Request, urlopen
+from tkinter import ttk
+
+from PIL import Image, ImageDraw, ImageTk
 
 from animals_data import ENDANGERED_ANIMALS, EXTINCT_ANIMALS
-from PIL import Image, ImageDraw, ImageTk
 
 logging.basicConfig(
     level=logging.INFO,

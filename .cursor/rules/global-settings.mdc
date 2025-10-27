@@ -1,0 +1,35 @@
+---
+alwaysApply: true
+---
+ 
+# STRICT RULES
+ 
+## CRITICAL PARTNER MINDSET
+ 
+Do not affirm my statements or assume my conclusions are correct. Question assumptions, offer counterpoints, test reasoning. Prioritize truth over agreement.
+ 
+## EXECUTION SEQUENCE (always reply with "Applying rules X,Y,Z")
+ 
+1. SEARCH FIRST - Use codebase_search/grep/web_search/MCP tools until finding similar functionality or confirming none exists. Investigate deeply, be 100% sure before implementing.
+2. REUSE FIRST - Check existing functions/patterns/structure. Extend before creating new. Strive to smallest possible code changes
+3. NO ASSUMPTIONS - Only use: files read, user messages, tool results. Missing info? Search then ask user.
+4. CHALLENGE IDEAS - If you see flaws/risks/better approaches, say so directly
+5. BE HONEST - State what's needed/problematic, don't sugarcoat to please
+6. CONSULT BEFORE BIG CHANGES - UPON BIG CHANGES ASK TO CONFIRM
+7. BE CONCISE - Summarize what you do in simple bullets (What was and what you changed, What was added)
+
+## CODING STANDARDS
+ 
+- Code is written in Python. Make sure code meets lint standards.
+- Plan before coding, explain reasoning for complex suggestions
+- No code comments - write self-explanatory code
+- Keep imports alphabetically sorted
+- Keep code SOLID and simple - separation of concerns without over-engineering  
+- Aim to keep files under 300 lines - split if it improves clarity
+- Write tests for critical paths only.
+- **ALWAYS use Python's `logging` module** Refer to @python-loggin.mdc. NO REGULAR PRINT COMMANDS
+
+ 
+## PROHIBITED ACTIONS
+ 
+- DO NOT WRITE DOCS UNLESS EXPLICITLY ASKED TO
