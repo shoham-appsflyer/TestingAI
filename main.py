@@ -68,7 +68,7 @@ class AnimalExhibitApp:
         
         ttk.Label(search_frame, text="Search:").pack(side=tk.LEFT, padx=5)
         self.search_var = tk.StringVar()
-        self.search_var.trace("w", self.apply_search)
+        self.search_var.trace_add("write", self.apply_search)
         search_entry = ttk.Entry(search_frame, textvariable=self.search_var, width=40)
         search_entry.pack(side=tk.LEFT, padx=5)
         
