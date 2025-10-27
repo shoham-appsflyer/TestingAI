@@ -1,0 +1,71 @@
+---
+description: Python project setup and dependency management requirements
+alwaysApply: true
+---
+# Python Project Setup and Dependencies
+
+## MANDATORY CHECKS FOR EVERY PYTHON PROJECT
+
+### 1. Virtual Environment
+- **ALWAYS verify venv exists** before any package operations
+- If missing, create with: `python3 -m venv venv`
+- Document venv location in project structure
+
+### 2. Requirements.txt Management
+- **ALWAYS check requirements.txt exists** when working with Python code
+- If missing, create it immediately
+- **ALWAYS scan all Python files for imports** to ensure completeness:
+  - Check standard library imports (usually don't need listing)
+  - Check third-party packages (MUST be in requirements.txt)
+  - Common packages that need explicit installation:
+    - `Pillow` for PIL
+    - `requests` for HTTP
+    - `numpy`, `pandas` for data science
+    - `flask`, `django` for web frameworks
+    - System packages like `tkinter` may need OS-level install (e.g., `python-tk@3.13` on macOS)
+
+### 3. Dependency Discovery Process
+When creating or updating requirements.txt:
+1. Read all `.py` files in the project
+2. Extract all `import` and `from ... import` statements
+3. Identify third-party packages (not in standard library)
+4. Add with specific versions: `package==version`
+5. Test installation in clean venv to verify completeness
+
+### 4. System Dependencies
+- **Document system-level dependencies** (like tkinter on macOS)
+- Add installation instructions to README
+- Common system dependencies:
+  - macOS: `brew install python-tk@3.13`
+  - Ubuntu/Debian: `apt-get install python3-tk`
+  - Windows: Usually bundled with Python
+
+### 5. Verification Steps
+Before considering project setup complete:
+1. Create fresh venv
+2. Install from requirements.txt
+3. Test all imports work
+4. Document any system dependencies
+
+## WORKFLOW FOR NEW PYTHON PROJECTS
+
+```bash
+# 1. Create venv
+python3 -m venv venv
+
+# 2. Activate venv
+source venv/bin/activate  # macOS/Linux
+# or: venv\Scripts\activate  # Windows
+
+# 3. Install/update packages
+pip install -r requirements.txt
+
+# 4. Verify imports
+python -c "import module_name; print('Success')"
+```
+
+## COMMON MISTAKES TO AVOID
+- Forgetting system-level dependencies (tkinter, etc.)
+- Not checking all Python files for imports
+- Missing package versions in requirements.txt
+- Assuming standard library modules need listing
